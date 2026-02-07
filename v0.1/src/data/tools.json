@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "Research Copilot",
+    "useCase": "快速整理论文、研报与新闻信息，适合投研与策略分析。",
+    "updatedAt": "2026-02-01"
+  },
+  {
+    "tool": "Workflow Automator",
+    "useCase": "把重复流程自动化，节省运营与内容整理时间。",
+    "updatedAt": "2026-02-01"
+  },
+  {
+    "tool": "Insight Canvas",
+    "useCase": "结构化输出观点与结论，适合写行业评论。",
+    "updatedAt": "2026-02-01"
+  }
+]

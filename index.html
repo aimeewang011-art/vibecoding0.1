@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人主页 Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">YourName</a>
+    <nav>
+      <a href="#about">关于我</a>
+      <a href="#domains">专业领域</a>
+      <a href="#ai">AI实践</a>
+      <a href="#growth">终身成长</a>
+      <a href="#connect">联系</a>
+    </nav>
+  </header>
+
+  <main id="home" class="page">
+    <section class="hero card hero-card">
+      <p class="tag">数字身份名片</p>
+      <h1>资深专家 · 终身成长践行者 · AI实践者</h1>
+      <p class="typewriter" id="typewriter"></p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#connect">合作咨询</a>
+        <a class="btn btn-ghost" href="#social">关注社媒</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article id="about" class="card span-4">
+        <h2>关于我</h2>
+        <p>聚焦二级市场投资、战略与 ESG 出口合规，持续分享可落地的实战经验。</p>
+      </article>
+
+      <article id="domains" class="card span-4">
+        <h2>专业领域</h2>
+        <ul>
+          <li>二级市场投资分析与策略</li>
+          <li>企业战略设计与执行</li>
+          <li>ESG 与出口合规框架实践</li>
+        </ul>
+      </article>
+
+      <article id="ai" class="card span-4">
+        <h2>AI 实践项目</h2>
+        <p>展示 AI 在研究、生产力和业务流程中的实践项目与复盘。</p>
+        <button class="btn btn-ghost small">查看项目案例</button>
+      </article>
+
+      <article class="card span-6">
+        <h2>AI 工具推荐（每周更新）</h2>
+        <div class="tool-list">
+          <div class="tool-item">
+            <strong>Research Copilot</strong>
+            <p>快速整理论文与行业资料，提升研究效率。</p>
+          </div>
+          <div class="tool-item">
+            <strong>Workflow Automator</strong>
+            <p>把重复流程自动化，节省运营时间。</p>
+          </div>
+        </div>
+      </article>
+
+      <article id="growth" class="card span-6">
+        <h2>终身成长专栏（每月更新）</h2>
+        <p>记录认知升级、学习路径与行动方法，建立长期成长系统。</p>
+        <div class="chips">
+          <span>学习方法</span><span>认知升级</span><span>习惯系统</span>
+        </div>
+      </article>
+
+      <article class="card span-4 stats">
+        <h2>公开数据背书</h2>
+        <p><strong id="readCount">12,480</strong> 次阅读</p>
+        <p><strong id="downloadCount">860</strong> 次下载</p>
+        <p><strong id="memberCount">1,230</strong> 位圈友关注</p>
+      </article>
+
+      <article class="card span-4 interaction">
+        <h2>互动区</h2>
+        <div class="mood">
+          <button data-mood="有启发">👍 有启发</button>
+          <button data-mood="很专业">🔥 很专业</button>
+          <button data-mood="想合作">🤝 想合作</button>
+        </div>
+        <p id="moodResult">选择你的反馈</p>
+      </article>
+
+      <article id="social" class="card span-4">
+        <h2>社交媒体入口</h2>
+        <div class="socials">
+          <a href="#">公众号</a>
+          <a href="#">小红书</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </article>
+
+      <article id="connect" class="card span-12">
+        <h2>联系 / 留言 / 订阅</h2>
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="你的称呼" required />
+          <input type="email" placeholder="你的邮箱" required />
+          <textarea placeholder="想咨询的内容（投资/战略/ESG/AI）" rows="4" required></textarea>
+          <button type="submit" class="btn btn-primary">提交留言</button>
+        </form>
+        <p id="formMsg"></p>
+      </article>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
