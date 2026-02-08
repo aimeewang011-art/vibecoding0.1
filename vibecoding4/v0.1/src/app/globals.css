@@ -219,6 +219,18 @@ body {
   gap: 14px;
 }
 
+.simple-list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--ink-strong);
+  display: grid;
+  gap: 8px;
+}
+
+.simple-list li {
+  color: var(--ink-soft);
+}
+
 .card {
   border: 1px solid rgba(122, 167, 255, 0.24);
   border-radius: 16px;
