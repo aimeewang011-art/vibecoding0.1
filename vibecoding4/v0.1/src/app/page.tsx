@@ -53,9 +53,15 @@ export default function Home() {
         <h2>项目成果 - 产品思维</h2>
         <div className="grid-3">
           {domains.map((item, index) => (
-            <article className={`card domain-card domain-${index + 1}`} key={item.title}>
+            <a
+              className={`card domain-card domain-${index + 1}`}
+              href={item.href}
+              key={item.title}
+              rel="noreferrer"
+              target="_blank"
+            >
               <h3 className="card-title">{item.title}</h3>
-            </article>
+            </a>
           ))}
         </div>
       </section>
@@ -64,21 +70,33 @@ export default function Home() {
         <h2>项目成果 - 落地实践</h2>
         <div className="grid-3">
           {growthTracks.map((item) => (
-            <article className="card" key={item.title}>
+            <a
+              className="card"
+              href={item.href}
+              key={item.title}
+              rel="noreferrer"
+              target="_blank"
+            >
               <h3 className="card-title">{item.title}</h3>
-            </article>
+            </a>
           ))}
         </div>
       </section>
 
-      <section className="section section-block posts-block" id="growth-posts">
+      <a
+        className="section section-block posts-block section-link"
+        href="https://my.feishu.cn/docx/OqyVdOHD7oN7YhxZyLXcgEx0nxe"
+        id="growth-posts"
+        rel="noreferrer"
+        target="_blank"
+      >
         <h2>学习复盘</h2>
         <ul className="simple-list">
           {posts.map((post) => (
             <li key={post.title}>{post.title}</li>
           ))}
         </ul>
-      </section>
+      </a>
 
       <section className="section section-block social-block" id="social">
         <h2>我的AI分身（敬请期待）</h2>
